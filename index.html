@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>樂樂與安安的作品集</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">樂樂 & 安安</div>
+      <ul class="nav-links">
+        <li><a href="#about">關於</a></li>
+        <li><a href="#projects">作品</a></li>
+        <li><a href="#skills">技能</a></li>
+        <li><a href="#contact">聯絡</a></li>
+      </ul>
+      <div class="menu-toggle">☰</div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>小小藝術家<br>的世界</h1>
+      <p class="subtitle">樂樂（7歲）與安安（5歲）的創作紀錄</p>
+      <a href="#projects" class="cta">探索作品</a>
+    </div>
+    <div class="hero-image">
+      <img src="images/sisters.jpg" alt="兩位小藝術家一起創作">
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="container">
+      <h2>關於我們</h2>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>樂樂 · 7歲</h3>
+          <p>喜歡用蠟筆畫出大大的彩虹和房子。充滿想像力，總是能把日常變成有趣的故事。最喜歡的顏色是黃色和藍色。</p>
+        </div>
+        <div class="about-card">
+          <h3>安安 · 5歲</h3>
+          <p>熱愛水彩和手工藝，特別是畫可愛的動物。觀察力敏銳，常常用手機拍下花朵和雲朵，把世界變成自己的畫布。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <div class="container">
+      <h2>作品集</h2>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="drawing">繪畫</button>
+        <button class="filter-btn" data-filter="craft">手工</button>
+        <button class="filter-btn" data-filter="photo">攝影</button>
+        <button class="filter-btn" data-filter="story">故事</button>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card" data-category="drawing">
+          <img src="images/rainbow.jpg" alt="彩虹房子">
+          <div class="overlay">
+            <h3>彩虹房子</h3>
+            <p>樂樂用蠟筆畫的快樂之家，彩虹下住著一家人。</p>
+          </div>
+        </div>
+        <div class="project-card" data-category="drawing">
+          <img src="images/cat.jpg" alt="戴帽子的貓">
+          <div class="overlay">
+            <h3>戴帽子的貓</h3>
+            <p>安安的水彩作品，一隻微笑的貓戴著可愛帽子。</p>
+          </div>
+        </div>
+        <div class="project-card" data-category="craft">
+          <img src="images/butterfly.jpg" alt="紙蝴蝶">
+          <div class="overlay">
+            <h3>紙蝴蝶</h3>
+            <p>用彩色紙摺出的蝴蝶，輕輕一吹就飛起來。</p>
+          </div>
+        </div>
+        <div class="project-card" data-category="drawing">
+          <img src="images/handprint.jpg" alt="手印藝術">
+          <div class="overlay">
+            <h3>手印藝術</h3>
+            <p>用雙手創造的抽象色彩，充滿活力的印記。</p>
+          </div>
+        </div>
+        <div class="project-card" data-category="photo">
+          <img src="images/flower.jpg" alt="花朵特寫">
+          <div class="overlay">
+            <h3>花朵特寫</h3>
+            <p>安安用手機拍下的露珠花朵，發現自然的美。</p>
+          </div>
+        </div>
+        <div class="project-card" data-category="story">
+          <img src="images/dragon.jpg" alt="龍與公主">
+          <div class="overlay">
+            <h3>龍與公主</h3>
+            <p>樂樂創作的故事插畫，勇敢的公主與友善的龍。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="skills">
+    <div class="container">
+      <h2>技能</h2>
+      <div class="skills-list">
+        <div class="skill">
+          <h3>繪畫</h3>
+          <p>蠟筆、水彩、創意構圖</p>
+        </div>
+        <div class="skill">
+          <h3>手工藝</h3>
+          <p>摺紙、拼貼、立體創作</p>
+        </div>
+        <div class="skill">
+          <h3>攝影觀察</h3>
+          <p>手機拍攝自然與生活細節</p>
+        </div>
+        <div class="skill">
+          <h3>故事創作</h3>
+          <p>想像力豐富的敘事與角色</p>
+        </div>
+        <div class="skill">
+          <h3>色彩感知</h3>
+          <p>大膽用色與和諧搭配</p>
+        </div>
+        <div class="skill">
+          <h3>好奇心</h3>
+          <p>對世界永遠充滿探索精神</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>聯絡我們</h2>
+      <p class="contact-intro">想分享新作品或留言？歡迎上傳照片或檔案！</p>
+      <form id="contact-form" enctype="multipart/form-data">
+        <div class="form-group">
+          <label for="name">姓名</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">電郵</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+          <label for="message">訊息</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <div class="form-group">
+          <label for="file">上傳作品（支援手機拍攝）</label>
+          <input type="file" id="file" name="file" accept="image/*,.pdf,.doc,.docx" capture="environment">
+          <div id="file-preview" class="file-preview"></div>
+        </div>
+        <button type="submit" class="submit-btn">送出</button>
+      </form>
+      <div id="form-message" class="form-message"></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div>
+          <h3>樂樂 & 安安</h3>
+          <p>小小藝術家的作品集</p>
+        </div>
+        <div class="footer-links">
+          <a href="#about">關於</a>
+          <a href="#projects">作品</a>
+          <a href="#skills">技能</a>
+          <a href="#contact">聯絡</a>
+        </div>
+        <div class="footer-copy">
+          <p>&copy; 2026 樂樂與安安。保留所有權利。</p>
+          <p>以愛與想像力創作</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
