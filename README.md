@@ -12,17 +12,27 @@
 - 響應式設計
 - 平滑捲動
 - 精美頁尾
+- 使用 SVG 插圖，無需額外上傳圖片即可完整顯示
+
+## GitHub Pages 部署
+
+1. 開啟此倉庫的 **Settings** → **Pages**
+2. Source 選 **Deploy from a branch**
+3. Branch 選 **main**，資料夾選 **/ (root)**
+4. 按 Save
+
+網址將為：https://hkteddychan.github.io/kids-portfolio/
 
 ## 使用方法
 
-1. 下載所有檔案（index.html, style.css, script.js 及 images 資料夾）
+1. 下載所有檔案
 2. 用瀏覽器開啟 index.html
-3. 或上傳至任何靜態網站主機（GitHub Pages、Netlify 等）
+3. 或使用 GitHub Pages / Netlify 等部署
 
 ## 自訂
 
 - 修改 index.html 中的名字、描述和專案內容
-- 替換 images/ 資料夾中的圖片
+- 替換 images/ 資料夾中的 SVG 或加入真實照片
 - 調整 style.css 中的顏色與字體
 
 表單為前端示範，實際部署時可連接後端或 Formspree 等服務。
