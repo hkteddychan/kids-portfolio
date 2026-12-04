@@ -18,6 +18,7 @@
         <li><a href="#about">關於</a></li>
         <li><a href="#projects">作品</a></li>
         <li><a href="#skills">技能</a></li>
+        <li><a href="#upload">上傳</a></li>
         <li><a href="#contact">聯絡</a></li>
       </ul>
       <div class="menu-toggle">☰</div>
@@ -140,11 +141,37 @@
     </div>
   </section>
 
+  <section id="upload" class="contact">
+    <div class="container">
+      <h2>上傳新作品</h2>
+      <p class="contact-intro">選擇小藝術家，批次上傳照片到 Google Drive</p>
+      <form id="upload-form">
+        <div class="form-group">
+          <label>上傳給誰？</label>
+          <div style="display:flex;gap:1rem;margin-top:0.5rem;">
+            <label><input type="radio" name="child" value="Ariel" checked> Ariel</label>
+            <label><input type="radio" name="child" value="Florence"> Florence</label>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="files">選擇照片（可多選，支援手機拍攝）</label>
+          <input type="file" id="files" name="files" accept="image/*" multiple capture="environment">
+          <div id="upload-preview" class="file-preview"></div>
+        </div>
+        <button type="submit" class="submit-btn" id="upload-btn">上傳到 Google Drive</button>
+      </form>
+      <div id="upload-message" class="form-message"></div>
+      <p style="text-align:center;margin-top:1rem;font-size:0.9rem;color:#666;">
+        文件將儲存至 Google Drive 的對應資料夾。
+      </p>
+    </div>
+  </section>
+
   <section id="contact" class="contact">
     <div class="container">
       <h2>聯絡我們</h2>
-      <p class="contact-intro">想分享新作品或留言？歡迎上傳照片或檔案！</p>
-      <form id="contact-form" enctype="multipart/form-data">
+      <p class="contact-intro">有任何問題或想留言？</p>
+      <form id="contact-form">
         <div class="form-group">
           <label for="name">姓名</label>
           <input type="text" id="name" name="name" required>
@@ -157,12 +184,7 @@
           <label for="message">訊息</label>
           <textarea id="message" name="message" rows="5" required></textarea>
         </div>
-        <div class="form-group">
-          <label for="file">上傳作品（支援手機拍攝）</label>
-          <input type="file" id="file" name="file" accept="image/*,.pdf,.doc,.docx" capture="environment">
-          <div id="file-preview" class="file-preview"></div>
-        </div>
-        <button type="submit" class="submit-btn">送出</button>
+        <button type="submit" class="submit-btn">送出訊息</button>
       </form>
       <div id="form-message" class="form-message"></div>
     </div>
@@ -179,6 +201,7 @@
           <a href="#about">關於</a>
           <a href="#projects">作品</a>
           <a href="#skills">技能</a>
+          <a href="#upload">上傳</a>
           <a href="#contact">聯絡</a>
         </div>
         <div class="footer-copy">
